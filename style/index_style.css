@@ -1,0 +1,403 @@
+body {
+  margin: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f5f5f5;
+  overflow: auto;
+}
+
+/* Navigation bar styling */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f5f5f5;
+  color: rgb(1, 87, 87);
+}
+
+/* Logo styling */
+.logo-img {
+  height: 50px;
+  width: auto;
+}
+
+/* Navigation links container */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: rgb(1, 87, 87);
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bolder;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: black;
+  text-decoration: underline;
+}
+
+/* Hamburger Menu Button */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 30px;
+  height: 21px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  background-color: rgb(1, 87, 87);
+  width: 100%;
+}
+
+/* Dropdown styling */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.arrow {
+  margin-left: 5px;
+  font-size: 14px;
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover .arrow {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #f5f5f5;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 2;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px;
+  color: rgb(1, 87, 87);
+  text-decoration: none;
+  font-size: 18px;
+  transition: background-color 0.3s ease;
+}
+
+.dropdown-menu li a:hover {
+  background-color: rgb(1, 87, 87);
+  color: #fff;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive styling for mobile devices */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f5f5f5;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 10px 0;
+    z-index: 2;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 10px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+  }
+}
+
+.typing-effect {
+  font-size: 20px;
+  letter-spacing: 2px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+header {
+  margin: 1rem 0;
+}
+
+#main-text {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 1rem;
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+#image-collage {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  justify-content: center;
+  width: 100%;
+}
+
+#image-collage img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+#image-collage img:hover {
+  transform: scale(1.05); /* Slight zoom effect on hover */
+}
+
+#explore-now {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.5rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+  background-color: rgb(1, 87, 87);
+  color: #f5f5f5;
+  border-color: white;
+  border-width: 3px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+#explore-now:hover {
+  text-decoration: underline;
+}
+
+.features-section {
+  padding: 50px 20px;
+  background: linear-gradient(to right, #f9f9f9, #e9ecef);
+  text-align: center;
+}
+
+.features-section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.feature-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  margin: 20px;
+  background: #fff;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.feature-image img {
+  width: 315px;
+  height: 315px;
+  max-width: 500px;
+  object-fit: cover;
+  border-radius: 10px 0 0 10px;
+}
+
+.feature-content {
+  flex: 1;
+  padding: 20px;
+  text-align: left;
+}
+
+.feature-content h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: rgb(1, 87, 87);
+}
+
+.feature-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: black;
+}
+
+.explore-btn {
+  display: block;
+  margin: 1rem auto;
+  padding: 0.5rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  text-align: center;
+  background-color: rgb(1, 87, 87);
+  color: #f5f5f5;
+  border-color: white;
+  border-width: 5px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: fit-content;
+}
+.explore-btn a {
+  color: #f5f5f5;
+  text-decoration: none;
+}
+.explore-btn:hover {
+  text-decoration: underline;
+}
+
+html {
+  scroll-behavior: smooth; /* Optional, adds smooth scrolling for all links */
+}
+
+section {
+  padding: 1rem 1rem;
+}
+
+/* Back to Top Button Styling */
+.back-to-top {
+  display: none;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: rgb(1, 87, 87);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px;
+  cursor: pointer;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.back-to-top.visible {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background-color: rgb(0, 70, 70);
+}
+
+/* Full-page Footer Styling */
+.footer {
+  background-color: #f5f5f5; /* Use your primary color */
+  color: black; /* Use your secondary color */
+  padding: 40px 0;
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  position: relative;
+  width: 100%;
+  bottom: 0;
+}
+
+/* Footer links and buttons */
+.footer a {
+  color: rgb(1, 87, 87);
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer a:hover {
+  color: black;
+  transform: scale(1.05);
+}
+
+.footer .signup-login {
+  margin-top: 20px;
+}
+
+.footer .signup-login a {
+  margin: 0 10px;
+  padding: 12px 25px;
+  background-color: rgb(1, 87, 87);
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.footer .signup-login a:hover {
+  text-decoration: underline;
+  transform: scale(1.05);
+}
+
+.footer p {
+  margin-top: 20px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Link for 'Made by' with hover effect */
+.footer .made-by {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.footer .made-by a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer .made-by a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design for Footer */
+@media (max-width: 768px) {
+  .footer {
+    padding: 30px 0;
+  }
+
+  .footer .signup-login a {
+    display: block;
+    margin: 10px 0;
+  }
+}

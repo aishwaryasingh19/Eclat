@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Capsule</title>
+    <link rel="stylesheet" href="../style/time-capsule_style.css" />
+    <link rel="stylesheet" href="../style/index_style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="../img/eclat_logo.png" alt="eclat logo" class="logo-img" />
+      </div>
+      <!-- Hamburger Menu Button -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <!-- Navigation Links -->
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html #features" id="about-link">About</a>
+        <div class="dropdown">
+          <a href="#services" class="dropdown-toggle"
+            >Services <span class="arrow">&#9662;</span></a
+          >
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="vision-board.html">Vision Board</a></li>
+            <li><a href="time-capsule.html">Time Capsule</a></li>
+            <li><a href="incomplete.html">Progress Tracker</a></li>
+            <li><a href="incomplete.html">Motivation Hub</a></li>
+          </ul>
+        </div>
+
+        <a href="signup-login.html">Sign up</a>
+        <a href="signup-login.html">Log in</a>
+      </div>
+    </nav>
+    <!-- <div class="typing-effect">
+      <span id="demo"></span>
+    </div> -->
+
+    <div id="msg">
+      The Progress Tracker button can only be used once the Time Capsule is
+      unlocked.
+    </div>
+    <div class="container">
+      <h1>Time Capsule</h1>
+      <div id="setup">
+        <p>What progress do you want to achieve?</p>
+        <div class="todo-container" id="todo-container">
+          <input type="text" id="todo-input" placeholder="Add a task..." />
+          <button onclick="addTodo()">Add</button>
+          <div id="todo-list"></div>
+        </div>
+
+        <p>How long should we lock the time capsule?</p>
+        <div>
+          <input
+            type="number"
+            id="duration"
+            placeholder="Enter duration"
+            min="1"
+          />
+          <select id="time-unit">
+            <option value="seconds">Seconds</option>
+            <option value="hours">Hours</option>
+            <option value="days">Days</option>
+            <option value="weeks">Weeks</option>
+          </select>
+        </div>
+
+        <p>Choose start and end colors for the container transition:</p>
+        <input type="color" id="startColor" value="#6a11cb" />
+        <input type="color" id="endColor" value="#2575fc" />
+        <button onclick="lockTimeCapsule()">Lock Time Capsule</button>
+      </div>
+
+      <div id="countdown" class="hidden">
+        <p>Time Capsule Locking in...</p>
+        <div id="countdown-timer">3</div>
+      </div>
+
+      <div id="locked" class="hidden">
+        <h2>Time Capsule is Locked!</h2>
+        <p>Time until unlock:</p>
+        <div id="timer">0s</div>
+        <div id="messages"></div>
+      </div>
+
+      <div id="unlocked" class="hidden">
+        <h2>Your Time Capsule is Unlocked!</h2>
+        <p>Review your goals and mark the ones you've achieved:</p>
+        <div id="goal-content"></div>
+        <button onclick="finalizeProgress()">Finalize Progress</button>
+        <p id="summary" class="hidden"></p>
+      </div>
+
+      <div id="progress-tracker" class="hidden">
+        <h2>Progress Tracker</h2>
+        <p id="progress-summary"></p>
+        <button onclick="closeProgressTracker()">Close</button>
+      </div>
+    </div>
+    <script src="../script/index_script.js"></script>
+
+    <script src="../script/time-capsule_script.js"></script>
+  </body>
+</html>

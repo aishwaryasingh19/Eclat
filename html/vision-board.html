@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vision Board</title>
+    <link rel="stylesheet" href="../style/index_style.css" />
+    <link rel="stylesheet" href="../style/vision-board_style.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="logo">
+        <img src="../img/eclat_logo.png" alt="eclat logo" class="logo-img" />
+      </div>
+      <!-- Hamburger Menu Button -->
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <!-- Navigation Links -->
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="index.html #features" id="about-link">About</a>
+        <div class="dropdown">
+          <a href="#services" class="dropdown-toggle"
+            >Services <span class="arrow">&#9662;</span></a
+          >
+          <ul class="dropdown-menu" id="dropdownMenu">
+            <li><a href="vision-board.html">Vision Board</a></li>
+            <li><a href="time-capsule.html">Time Capsule</a></li>
+            <li><a href="incomplete.html">Progress Tracker</a></li>
+            <li><a href="incomplete.html">Motivation Hub</a></li>
+          </ul>
+        </div>
+
+        <a href="#">Sign up</a>
+        <a href="#">Log in</a>
+      </div>
+    </nav>
+    <div class="typing-effect">
+      <span id="demo"></span>
+    </div>
+
+    <section id="vision-board">
+      <h2>Craft Your Vision Board</h2>
+      <p>
+        Visualize your dreams and goals by crafting your personalized vision
+        board. Add images, write goals, and get inspired!
+      </p>
+
+      <!-- Drag-and-Drop Area -->
+      <div id="drop-area">
+        <p>Drag and drop images here, or click to upload.</p>
+        <input type="file" id="image-upload" accept="image/*" multiple />
+      </div>
+      <!-- Vision board container -->
+      <div id="board-container">
+        <!-- Placeholder for user content -->
+      </div>
+
+      <!-- Add controls -->
+      <div id="vision-controls">
+        <button id="add-image">Add Image</button>
+        <button id="add-text">Add Goal</button>
+        <button id="clear-board">Clear Board</button>
+      </div>
+    </section>
+
+    <script src="../script/index_script.js"></script>
+    <script src="../script/vision-board_script.js"></script>
+  </body>
+</html>

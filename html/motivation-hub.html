@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Goal Tracker</title>
+    <link rel="stylesheet" href="../style/motivation-hub_style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Goal Tracker</h1>
+    </header>
+
+    <main>
+      <section class="goal-section">
+        <h2>Set Your Goal</h2>
+        <div>
+          <label for="goal-duration">Choose your goal duration:</label>
+          <select id="goal-duration">
+            <option value="1">1 Year</option>
+            <option value="6">6 Months</option>
+            <option value="3">3 Months</option>
+            <option value="1">1 Month</option>
+          </select>
+          <button onclick="setGoal()">Set Goal</button>
+        </div>
+        <div id="goal-message"></div>
+      </section>
+
+      <section class="progress-section">
+        <h2>Daily Progress</h2>
+        <p>
+          Did your actions today bring you closer to your goal or away from it?
+        </p>
+        <button onclick="updateProgress(true)">Closer</button>
+        <button onclick="updateProgress(false)">Away</button>
+        <p id="progress-feedback"></p>
+      </section>
+
+      <section class="progress-bar-section">
+        <div class="progress-container">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+      </section>
+
+      <section class="calendar-section">
+        <h2>Progress Calendar</h2>
+        <div id="calendar"></div>
+      </section>
+
+      <section class="chart-section">
+        <canvas id="progress-chart"></canvas>
+      </section>
+    </main>
+
+    <script src="../script/motivation-hub_script.js"></script>
+  </body>
+</html>
